@@ -1,38 +1,119 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>خيرك بيدك</title>
-    <link rel="icon" href="img4.jpeg" type="image/jpeg">
+  <meta charset="utf-8">
+  <title>خيرك بيدك</title>
+  <link rel="icon" href="img4.jpeg" type="image/jpeg">
 </head>
 <body>
-
+  <main>
+    <!-- العنوان الرئيسي -->
     <h1>مرحبا بكم في صفحة التبرعات</h1>
+    <h2>تبرعات لدعم المجتمعات المحتاجة وإيصال الماء، الطعام، والملابس النظيفة لهم.</h2>
 
-    <p>تبرعات لدعم المجتمعات المحتاجة وإيصال الماء، الأكل، والملابس النظيفة لهم.</p>
+    <p>
+      اضغط هنا لرؤية المزيد من
+      <a target="_blank" href="https://share.google/images/XNoQ6vuv33QA8scE9">حديث عن الصدقة</a>.
+    </p>
 
+    <!-- صورة رئيسية مع رابط -->
+    <figure>
+      <a href="https://share.google/images/LVTzLL1btLEtj961D">
+        <img src="img5.png" alt="تبرع بالصدقة">
+      </a>
+      <figcaption>تبرعك يحدث فرقًا في حياة <em>المحتاجين</em>.</figcaption>
+    </figure>
+
+    <!-- نموذج التبرع -->
     <form action="page2.html">
-        الاسم: <input type="text"><br><br>
+      <fieldset>
+        <legend>الاسم:</legend>
+        <input type="text" name="name"placeholder=" اكتب الاسم"required>
+      </fieldset><br>
 
-        نوع التبرع:
-        <select>
-            <option>تبرع بالماء</option>
-            <option>تبرع بالأكل</option>
-            <option>تبرع بالملابس</option>
-        </select><br><br>
+      <!-- اختيار واحد فقط (Radio buttons) -->
+      <legend>اختر نوع الدفع (اختيار واحد):</legend>
+      <fieldset>
+     
+ <input type="radio" id="Applepay" name="donation-single" value="water" checked> 
+ <label for="water">Apple pay</label><br>
+ <input type="radio" id="stcpay" name="donation-single" value="food">  
+ <label for="food"> stc pay </label><br>
+ <input type="radio" id="card"  name="donation-single" value="clothes"> 
+ <label for="clothes"> بطاقة مدى </label><br>
+      
+      </fieldset><br>
 
-        <p>رسالة التبرع</p>
-        <textarea rows="4" cols="50" placeholder="اكتب رسالتك هنا..."></textarea><br><br>
+      <!-- عدة خيارات (Checkboxes) -->
+      <legend>اختر نوع التبرع (عدة خيارات ممكنة):</legend>
+<input type="checkbox"  id="water" name="donation-multiple" value="water"checked>  
+ <label for="water">تبرع بالماء</label><br>
+ <label>
+<input type="checkbox"  id="food" name="donation-multiple" value="food">  
+ <label for="food">تبرع بالطعام</label><br>
+<input type="checkbox"  id="clothes" name="donation-multiple" value="clothes">  
+<label for="clothes">تبرع بالملابس</label><br>
+      </fieldset><br>
 
-        <button>إرسال</button>
+      <fieldset>
+        <legend>رسالة التبرع:</legend>
+        <textarea rows="4" cols="50" placeholder="اكتب رسالتك هنا..."></textarea>
+      </fieldset><br>
+
+      <fieldset>
+        <legend>ارفق رابط صورة التبرع (اختياري):</legend>
+        <input type="text" name="donation-url" placeholder="رابط الصورة"required>
+      </fieldset><br>
+
+      <button type="submit">إرسال</button>
     </form>
 
-    <hr>
+    <!-- القوائم -->
+    <section>
+      <h2>ماذا يقدم المتبرعون عادة؟</h2>
+      <ul>
+        <li>الماء النظيف</li>
+        <li>الطعام</li>
+        <li>الملابس</li>
+      </ul>
 
-    <h2>صور للتبرعات</h2>
-    <img src="img1.png" width="300" alt="تبرع بالماء">
-    <img src="img2.jpeg" width="300" alt="تبرع بالأكل">
-    <img src="img3.jpeg" width="300" alt="تبرع بالملابس">
+      <h2>خطوات التبرع:</h2>
+      <ol>
+        <li>اختيار نوع التبرع</li>
+        <li>كتابة رسالة التبرع</li>
+        <li>إرسال النموذج</li>
+      </ol>
+    </section>
 
+    <!-- صور التبرعات -->
+    <section>
+      <h2>صور للتبرعات</h2>
+      
+      <figure>
+        <a href="https://share.google/images/EpK4OvLHuLs70KAIO">
+          <img src="img1.png" width="300" alt="تبرع بالملابس">
+        </a>
+        <figcaption>المحتاجون بحاجة إلى <strong>الملابس النظيفة</strong>.</figcaption>
+      </figure>
+      
+      <figure>
+        <a href="https://share.google/images/oJ8TlAGeSmT3oc1MU">
+          <img src="img2.jpeg" width="300" alt="تبرع بالماء">
+        </a>
+        <figcaption>المحتاجون بحاجة إلى <strong>الماء النظيف</strong>.</figcaption>
+      </figure>
+      
+      <figure>
+        <a href="https://share.google/images/EZzwKbWUUYN39nK2z">
+          <img src="img3.jpeg" width="300" alt="تبرع بالطعام">
+        </a>
+        <figcaption>المحتاجون بحاجة إلى <strong>الغذاء الصحي</strong>.</figcaption>
+      </figure>
+      
+    </section>
+  </main>
+  <footer>
+    <p><a href="https://ehsan.sa/"> منصة إحسان</a> قم بتبرع هنا </p>
+  </footer>
 </body>
 </html>
-
